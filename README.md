@@ -43,9 +43,9 @@ My main open-source project, and the fastest way to see how I work. It mines PRs
 
 I read the code of LLM eval and interpretability libraries I use, find real bugs, and send fixes with regression tests. Every one of these started as a bug I hit or spotted myself.
 
-33 merged pull requests across 28 upstream repositories.
+35 merged pull requests across 30 upstream repositories.
 
-[![Merged PRs](https://img.shields.io/badge/merged_PRs-33-8957e5?logo=github)](https://github.com/pulls?q=is%3Apr+author%3Aabhishekcpp007+is%3Amerged+-user%3Aabhishekcpp007)
+[![Merged PRs](https://img.shields.io/badge/merged_PRs-35-8957e5?logo=github)](https://github.com/pulls?q=is%3Apr+author%3Aabhishekcpp007+is%3Amerged+-user%3Aabhishekcpp007)
 [![Issues](https://img.shields.io/badge/bug_reports-8-d29922?logo=github)](https://github.com/issues?q=is%3Aissue+author%3Aabhishekcpp007+-user%3Aabhishekcpp007)
 
 | Project | ⭐ | PR | Status | What I fixed |
@@ -83,6 +83,8 @@ I read the code of LLM eval and interpretability libraries I use, find real bugs
 | [**exceptiongroup**](https://github.com/agronholm/exceptiongroup) <br><sub>agronholm</sub> | 51 | [#169](https://github.com/agronholm/exceptiongroup/pull/169) | ![status](https://img.shields.io/github/pulls/detail/state/agronholm/exceptiongroup/169?label=) | `subgroup()` and `split()` didn't check what `derive()` returned, so a broken override got an `AttributeError` or no error at all |
 | [**exceptiongroup**](https://github.com/agronholm/exceptiongroup) <br><sub>agronholm</sub> | 51 | [#170](https://github.com/agronholm/exceptiongroup/pull/170) | ![status](https://img.shields.io/github/pulls/detail/state/agronholm/exceptiongroup/170?label=) | A class that isn't an exception type, like `bool`, was used as a predicate and quietly matched everything |
 | [**OpenEnv**](https://github.com/openenv/OpenEnv) <br><sub>openenv</sub> | 2.9k | [#1684](https://github.com/openenv/OpenEnv/pull/1684) | ![status](https://img.shields.io/github/pulls/detail/state/openenv/OpenEnv/1684?label=) | TextArena now clears the previous episode’s reward signals before taking the reset snapshot, so a new episode starts with clean state. |
+| [**Minigrid**](https://github.com/Farama-Foundation/Minigrid) <br><sub>Farama-Foundation</sub> | 2.6k | [#551](https://github.com/Farama-Foundation/Minigrid/pull/551) | ![status](https://img.shields.io/github/pulls/detail/state/Farama-Foundation/Minigrid/551?label=) | `MissionSpace.contains` compared inclusive placeholder spans with `<`, so two placeholders sharing one character weren't treated as overlapping and valid missions like `go 11 steps` were rejected |
+| [**boost-histogram**](https://github.com/scikit-hep/boost-histogram) <br><sub>scikit-hep</sub> | 165 | [#1209](https://github.com/scikit-hep/boost-histogram/pull/1209) | ![status](https://img.shields.io/github/pulls/detail/state/scikit-hep/boost-histogram/1209?label=) | `mean` storage stored NaN deltas when a bin's variance was undefined, so a `to_uhi`/`from_uhi` round trip broke every single-entry bin |
 
 **Bug reports**
 - [langchain-ai/deepagents#7477](https://github.com/langchain-ai/deepagents/issues/7477): `execute` timeout leaves the command's child processes running (fix ready on my fork)
