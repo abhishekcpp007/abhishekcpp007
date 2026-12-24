@@ -96,9 +96,9 @@ I read the code of LLM eval and interpretability libraries I use, find real bugs
 
 ## 🧰 Tech I use
 
-**Daily:** Python · Docker · pytest · Git · AWS (ECR, S3, Lambda, Glue) · Linux · GitHub Actions
+**Daily:** Python · Docker · pytest · Git · AWS (ECR, S3) · Linux · GitHub Actions
 
-**LLM and RL:** Claude, GPT and GLM APIs · LLM-as-judge · Hugging Face · PyTorch · Terminal-Bench / Harbor · Multi-SWE-bench · LangChain
+**LLM and RL:** Claude, GPT and GLM APIs · LLM-as-judge · Hugging Face · Terminal-Bench / Harbor · Multi-SWE-bench · LangChain
 
 **Backend and data:** FastAPI · PostgreSQL · Redis · SQL · Snowflake · ETL pipelines
 
