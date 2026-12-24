@@ -96,6 +96,8 @@ I read the code of LLM eval and interpretability libraries I use, find real bugs
 
 ## 🧰 Tech I use
 
+**Languages:** Python · C++ · JavaScript · SQL
+
 **Daily:** Python · Docker · pytest · Git · AWS (ECR, S3) · Linux · GitHub Actions
 
 **LLM and RL:** Claude, GPT and GLM APIs · LLM-as-judge · Hugging Face · Terminal-Bench / Harbor · Multi-SWE-bench · LangChain
